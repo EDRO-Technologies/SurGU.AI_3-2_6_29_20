@@ -1,0 +1,6 @@
+[submodule "backend"]
+	path = backend
+	url = https://github.com/nkm-01/hackaton-backend/
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/RedCross321/hac_front/
